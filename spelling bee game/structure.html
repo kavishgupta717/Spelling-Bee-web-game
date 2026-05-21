@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spelling Bee Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>Spelling Bee Game</h1>
+
+        <div class="word-box">
+            Unscramble Word:
+            <span id="scrambled-word"></span>
+        </div>
+
+        <input type="text" id="user-input" placeholder="Enter correct spelling">
+
+        <button onclick="checkAnswer()">Submit</button>
+        <button onclick="nextWord()">Next Word</button>
+
+        <div class="result" id="result"></div>
+
+        <div class="score">
+            Score: <span id="score">0</span>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
